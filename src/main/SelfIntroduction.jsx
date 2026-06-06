@@ -16,7 +16,7 @@ function SelfIntroduction() {
         <strong>Location:</strong> Chennai
       </p>
       <p>
-        <strong>Hobbies:</strong> listing music,playing cricket,carrom 
+        <strong>Hobbies:</strong> listing music,playing cricket,carrom git 
       </p>
       <p>
         <strong>Career Goal:</strong> To become a Full Stack Developer
